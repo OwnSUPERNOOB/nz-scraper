@@ -1,0 +1,18 @@
+# Woolworths NZ URLs for Price Comparison
+# Format: URL [categories=category] [pages=N]
+
+# Dairy
+woolworths.co.nz/shop/browse/fridge-deli/milk categories=milk pages=2
+woolworths.co.nz/shop/browse/fridge-deli/cheese categories=cheese pages=2
+woolworths.co.nz/shop/browse/fridge-deli/yoghurt-desserts categories=yoghurt
+
+# Meat
+woolworths.co.nz/shop/browse/meat-poultry/chicken-poultry categories=chicken
+woolworths.co.nz/shop/browse/meat-poultry/beef categories=beef
+
+# Pantry
+woolworths.co.nz/shop/browse/pantry/snacks-sweets/chips categories=chips pages=2
+woolworths.co.nz/shop/browse/pantry/biscuits-crackers/biscuits-cookies categories=biscuits pages=2
+
+# Frozen
+woolworths.co.nz/shop/browse/frozen/ice-cream-sorbet/tubs categories=ice-cream pages=2

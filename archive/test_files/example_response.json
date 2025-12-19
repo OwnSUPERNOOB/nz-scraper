@@ -1,0 +1,103 @@
+{
+  "location": "Auckland",
+  "item_name": "milk",
+  "results": [
+    {
+      "company_name": "PakNSave",
+      "stores": [
+        {
+          "store_name": "PakNSave Westgate",
+          "store_address": "Fernhill Drive, Westgate, Auckland",
+          "distance": "1.2 km",
+          "products": [
+            {
+              "name": "Anchor Blue Milk 2L",
+              "price": 4.99,
+              "size": "2L",
+              "unit_price": "$2.50/L",
+              "availability": "In Stock",
+              "product_image": "https://example.com/image.jpg",
+              "product_url": "https://www.paknsave.co.nz/product/..."
+            }
+          ]
+        },
+        {
+          "store_name": "PakNSave Sylvia Park",
+          "store_address": "286 Mt Wellington Highway, Auckland",
+          "distance": "2.5 km",
+          "products": []
+        },
+        {
+          "store_name": "PakNSave Botany",
+          "store_address": "588 Chapel Road, Botany, Auckland",
+          "distance": "3.1 km",
+          "products": []
+        },
+        {
+          "store_name": "PakNSave Royal Oak",
+          "store_address": "625 Mt Albert Road, Royal Oak, Auckland",
+          "distance": "3.8 km",
+          "products": []
+        }
+      ]
+    },
+    {
+      "company_name": "Woolworths",
+      "stores": [
+        {
+          "store_name": "Woolworths Metro Queen Street",
+          "store_address": "Queen Street, Auckland CBD",
+          "distance": "0.8 km",
+          "products": []
+        },
+        {
+          "store_name": "Woolworths Ponsonby",
+          "store_address": "139 Ponsonby Road, Auckland",
+          "distance": "1.5 km",
+          "products": []
+        },
+        {
+          "store_name": "Woolworths St Lukes",
+          "store_address": "80 St Lukes Road, Auckland",
+          "distance": "2.2 km",
+          "products": []
+        },
+        {
+          "store_name": "Woolworths Newmarket",
+          "store_address": "309 Broadway, Newmarket, Auckland",
+          "distance": "2.7 km",
+          "products": []
+        }
+      ]
+    },
+    {
+      "company_name": "New World",
+      "stores": [
+        {
+          "store_name": "New World Victoria Park",
+          "store_address": "103 Halsey Street, Auckland",
+          "distance": "1.0 km",
+          "products": []
+        },
+        {
+          "store_name": "New World Parnell",
+          "store_address": "29 Heather Street, Parnell, Auckland",
+          "distance": "1.8 km",
+          "products": []
+        },
+        {
+          "store_name": "New World Mt Eden",
+          "store_address": "436 Mt Eden Road, Auckland",
+          "distance": "2.4 km",
+          "products": []
+        },
+        {
+          "store_name": "New World Greenlane",
+          "store_address": "107 Greenlane Road East, Auckland",
+          "distance": "3.0 km",
+          "products": []
+        }
+      ]
+    }
+  ]
+}

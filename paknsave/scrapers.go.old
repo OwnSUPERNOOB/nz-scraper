@@ -1,0 +1,333 @@
+package scrapers
+
+import (
+	"context"
+	"fmt"
+	"log"
+	"net/url"
+	"strconv"
+	"strings"
+	"time"
+
+	"github.com/PuerkitoBio/goquery"
+	"github.com/chromedp/chromedp"
+	"nz-store-scrape/models"
+)
+
+// ScrapePakNSave scrapes PakNSave website for products
+func ScrapePakNSave(location, item string) models.CompanyResults {
+	stores := []models.Store{}
+
+	// Get top 4 closest stores for this location
+	storeLocations, err := GetPakNSaveStores(location)
+	if err != nil {
+		log.Printf("Error getting PakNSave stores: %v", err)
+		return models.CompanyResults{
+			CompanyName: "PakNSave",
+			Stores:      stores,
+		}
+	}
+
+	// For each store, search for the item
+	for _, storeLoc := range storeLocations {
+		searchURL := fmt.Sprintf("https://www.paknsave.co.nz/shop/search?q=%s", url.QueryEscape(item))
+		
+		log.Printf("Scraping PakNSave %s for '%s'", storeLoc.Name, item)
+
+		products, err := scrapeProductsPakNSave(searchURL)
+		if err != nil {
+			log.Printf("Error scraping PakNSave %s: %v", storeLoc.Name, err)
+			continue
+		}
+
+		if len(products) > 0 {
+			stores = append(stores, models.Store{
+				StoreName:    storeLoc.Name,
+				StoreAddress: storeLoc.Address,
+				Distance:     fmt.Sprintf("%.1f km", storeLoc.Distance),
+				Products:     products,
+			})
+		}
+	}
+
+	return models.CompanyResults{
+		CompanyName: "PakNSave",
+		Stores:      stores,
+	}
+}
+
+// ScrapeWoolworths scrapes Woolworths website for products
+func ScrapeWoolworths(location, item string) models.CompanyResults {
+	stores := []models.Store{}
+
+	// Get top 4 closest stores for this location
+	storeLocations, err := GetWoolworthsStores(location)
+	if err != nil {
+		log.Printf("Error getting Woolworths stores: %v", err)
+		return models.CompanyResults{
+			CompanyName: "Woolworths",
+			Stores:      stores,
+		}
+	}
+
+	// For each store, search for the item
+	for _, storeLoc := range storeLocations {
+		searchURL := fmt.Sprintf("https://www.woolworths.co.nz/shop/search?q=%s", url.QueryEscape(item))
+		
+		log.Printf("Scraping Woolworths %s for '%s'", storeLoc.Name, item)
+
+		products, err := scrapeProductsWoolworths(searchURL)
+		if err != nil {
+			log.Printf("Error scraping Woolworths %s: %v", storeLoc.Name, err)
+			continue
+		}
+
+		if len(products) > 0 {
+			stores = append(stores, models.Store{
+				StoreName:    storeLoc.Name,
+				StoreAddress: storeLoc.Address,
+				Distance:     fmt.Sprintf("%.1f km", storeLoc.Distance),
+				Products:     products,
+			})
+		}
+	}
+
+	return models.CompanyResults{
+		CompanyName: "Woolworths",
+		Stores:      stores,
+	}
+}
+
+// ScrapeNewWorld scrapes New World website for products
+func ScrapeNewWorld(location, item string) models.CompanyResults {
+	stores := []models.Store{}
+
+	// Get top 4 closest stores for this location
+	storeLocations, err := GetNewWorldStores(location)
+	if err != nil {
+		log.Printf("Error getting New World stores: %v", err)
+		return models.CompanyResults{
+			CompanyName: "New World",
+			Stores:      stores,
+		}
+	}
+
+	// For each store, search for the item
+	for _, storeLoc := range storeLocations {
+		searchURL := fmt.Sprintf("https://www.newworld.co.nz/shop/search?q=%s", url.QueryEscape(item))
+		
+		log.Printf("Scraping New World %s for '%s'", storeLoc.Name, item)
+
+		products, err := scrapeProductsNewWorld(searchURL)
+		if err != nil {
+			log.Printf("Error scraping New World %s: %v", storeLoc.Name, err)
+			continue
+		}
+
+		if len(products) > 0 {
+			stores = append(stores, models.Store{
+				StoreName:    storeLoc.Name,
+				StoreAddress: storeLoc.Address,
+				Distance:     fmt.Sprintf("%.1f km", storeLoc.Distance),
+				Products:     products,
+			})
+		}
+	}
+
+	return models.CompanyResults{
+		CompanyName: "New World",
+		Stores:      stores,
+	}
+}
+
+// Helper function to scrape products from PakNSave
+func scrapeProductsPakNSave(searchURL string) ([]models.Product, error) {
+	products := []models.Product{}
+
+	// Fetch HTML using headless browser to bypass Cloudflare
+	html, err := fetchWithBrowser(searchURL)
+	if err != nil {
+		return products, err
+	}
+
+	// Parse HTML
+	doc, err := goquery.NewDocumentFromReader(strings.NewReader(html))
+	if err != nil {
+		return products, err
+	}
+
+	// Find product cards - these selectors may need adjustment based on actual site structure
+	doc.Find(".fs-product-card").Each(func(i int, s *goquery.Selection) {
+		if i >= 20 { // Limit to first 20 products
+			return
+		}
+
+		product := models.Product{
+			Name:         cleanText(s.Find(".fs-product-card__description").Text()),
+			Price:        parsePrice(s.Find(".fs-product-card__price").Text()),
+			Size:         cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			UnitPrice:    cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			Availability: "In Stock",
+		}
+
+		if imgSrc, exists := s.Find(".fs-product-card__product-image img").Attr("src"); exists {
+			product.ProductImage = imgSrc
+		}
+
+		if link, exists := s.Find("a").Attr("href"); exists {
+			product.ProductURL = "https://www.paknsave.co.nz" + link
+		}
+
+		if product.Name != "" {
+			products = append(products, product)
+		}
+	})
+
+	return products, nil
+}
+
+// Helper function to scrape products from Woolworths
+func scrapeProductsWoolworths(searchURL string) ([]models.Product, error) {
+	products := []models.Product{}
+
+	html, err := fetchWithBrowser(searchURL)
+	if err != nil {
+		return products, err
+	}
+
+	doc, err := goquery.NewDocumentFromReader(strings.NewReader(html))
+	if err != nil {
+		return products, err
+	}
+
+	// Find product cards - adjust selectors as needed
+	doc.Find(".fs-product-card").Each(func(i int, s *goquery.Selection) {
+		if i >= 20 {
+			return
+		}
+
+		product := models.Product{
+			Name:         cleanText(s.Find(".fs-product-card__description").Text()),
+			Price:        parsePrice(s.Find(".fs-product-card__price").Text()),
+			Size:         cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			UnitPrice:    cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			Availability: "In Stock",
+		}
+
+		if imgSrc, exists := s.Find(".fs-product-card__product-image img").Attr("src"); exists {
+			product.ProductImage = imgSrc
+		}
+
+		if link, exists := s.Find("a").Attr("href"); exists {
+			product.ProductURL = "https://www.woolworths.co.nz" + link
+		}
+
+		if product.Name != "" {
+			products = append(products, product)
+		}
+	})
+
+	return products, nil
+}
+
+// Helper function to scrape products from New World
+func scrapeProductsNewWorld(searchURL string) ([]models.Product, error) {
+	products := []models.Product{}
+
+	html, err := fetchWithBrowser(searchURL)
+	if err != nil {
+		return products, err
+	}
+
+	doc, err := goquery.NewDocumentFromReader(strings.NewReader(html))
+	if err != nil {
+		return products, err
+	}
+
+	// Find product cards
+	doc.Find(".fs-product-card").Each(func(i int, s *goquery.Selection) {
+		if i >= 20 {
+			return
+		}
+
+		product := models.Product{
+			Name:         cleanText(s.Find(".fs-product-card__description").Text()),
+			Price:        parsePrice(s.Find(".fs-product-card__price").Text()),
+			Size:         cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			UnitPrice:    cleanText(s.Find(".fs-product-card__price-per-unit").Text()),
+			Availability: "In Stock",
+		}
+
+		if imgSrc, exists := s.Find(".fs-product-card__product-image img").Attr("src"); exists {
+			product.ProductImage = imgSrc
+		}
+
+		if link, exists := s.Find("a").Attr("href"); exists {
+			product.ProductURL = "https://www.newworld.co.nz" + link
+		}
+
+		if product.Name != "" {
+			products = append(products, product)
+		}
+	})
+
+	return products, nil
+}
+
+// fetchWithBrowser uses Chrome headless browser to fetch HTML and bypass Cloudflare
+func fetchWithBrowser(url string) (string, error) {
+	// Create context with timeout
+	ctx, cancel := context.WithTimeout(context.Background(), 120*time.Second)
+	defer cancel()
+
+	// Create Chrome instance
+	opts := append(chromedp.DefaultExecAllocatorOptions[:],
+		chromedp.Flag("headless", true),
+		chromedp.Flag("disable-gpu", true),
+		chromedp.Flag("no-sandbox", true),
+		chromedp.Flag("disable-dev-shm-usage", true),
+	)
+
+	allocCtx, cancelAlloc := chromedp.NewExecAllocator(ctx, opts...)
+	defer cancelAlloc()
+
+	taskCtx, cancelTask := chromedp.NewContext(allocCtx, chromedp.WithLogf(log.Printf))
+	defer cancelTask()
+
+	var htmlContent string
+
+	// Navigate and get HTML
+	err := chromedp.Run(taskCtx,
+		chromedp.Navigate(url),
+		chromedp.Sleep(30*time.Second), // Wait longer for Cloudflare to resolve (increased from 5s to 30s)
+		chromedp.OuterHTML("html", &htmlContent),
+	)
+
+	if err != nil {
+		return "", fmt.Errorf("chromedp error: %v", err)
+	}
+
+	return htmlContent, nil
+}
+
+// Helper function to clean text
+func cleanText(text string) string {
+	return strings.TrimSpace(text)
+}
+
+// Helper function to parse price from text
+func parsePrice(priceText string) float64 {
+	// Remove currency symbols and whitespace
+	cleaned := strings.TrimSpace(priceText)
+	cleaned = strings.Replace(cleaned, "$", "", -1)
+	cleaned = strings.Replace(cleaned, ",", "", -1)
+	cleaned = strings.TrimSpace(cleaned)
+
+	// Try to parse as float
+	price, err := strconv.ParseFloat(cleaned, 64)
+	if err != nil {
+		return 0.0
+	}
+
+	return price
+}

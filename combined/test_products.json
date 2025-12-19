@@ -1,0 +1,3131 @@
+[
+  {
+    "id": "238699",
+    "name": "Mylk Made Almond Milk Barista Base Jar",
+    "size": "150mL",
+    "currentPrice": 9.89,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.89
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 65.9,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "282765",
+    "name": "Woolworths Milk Standard Bottle",
+    "size": "2L",
+    "currentPrice": 4.73,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.73
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.37,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282764",
+    "name": "Woolworths Milk Standard Bottle",
+    "size": "1L",
+    "currentPrice": 3.08,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.08
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.08,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282819",
+    "name": "Anchor Milk Standard Blue Bottle",
+    "size": "2L",
+    "currentPrice": 5.67,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.67
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.84,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "596964",
+    "name": "Woolworths Milk Standard Uht Carton",
+    "size": "1L",
+    "currentPrice": 2.19,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 2.19
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.19,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282766",
+    "name": "Woolworths Milk Lite",
+    "size": "2L",
+    "currentPrice": 4.73,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.73
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.37,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "744490",
+    "name": "Sanitarium So Good Almond Milk Unsweetened Carton",
+    "size": "1L",
+    "currentPrice": 4.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.49,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "191451",
+    "name": "Boring Oat Milk Barista Bottle",
+    "size": "1L",
+    "currentPrice": 3.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.9,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282772",
+    "name": "Woolworths Milk Lite Bottle",
+    "size": "1L",
+    "currentPrice": 3.08,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.08
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.08,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "120207",
+    "name": "Sanitarium So Good Oat Milk No Added Sugar Carton",
+    "size": "1L",
+    "currentPrice": 4.09,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.09
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.09,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "705692",
+    "name": "Anchor Milk Standard Blue Bottle",
+    "size": "3L",
+    "currentPrice": 8.39,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8.39
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "926885",
+    "name": "Vitasoy Almond Milk Unsweetened Carton",
+    "size": "1L",
+    "currentPrice": 3.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.3,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282767",
+    "name": "Woolworths Milk Trim",
+    "size": "2L",
+    "currentPrice": 4.73,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.73
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.37,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "79407",
+    "name": "Sanitarium So Good Oat Milk High Protein Carton",
+    "size": "1L",
+    "currentPrice": 3.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.99,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "310675",
+    "name": "Vitasoy Oat Milk Long Life Carton",
+    "size": "1L",
+    "currentPrice": 3.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.2,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282843",
+    "name": "Anchor Milk Lite 98.5% Fat Free Bottle",
+    "size": "2L",
+    "currentPrice": 5.67,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.67
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.84,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282848",
+    "name": "Anchor Milk Standard Blue Bottle",
+    "size": "1L",
+    "currentPrice": 3.45,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.45
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.45,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282793",
+    "name": "Meadow Fresh Milk Standard Original Bottle",
+    "size": "2L",
+    "currentPrice": 5.78,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.78
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.89,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "171712",
+    "name": "So Good Almond Milk High Protein Carton",
+    "size": "1L",
+    "currentPrice": 3.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.99,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "24318",
+    "name": "Sanitarium So Good Soy Milk Regular Long Life Carton",
+    "size": "1L",
+    "currentPrice": 3.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.99,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282827",
+    "name": "Anchor Calci+ Milk Trim Bottle",
+    "size": "2L",
+    "currentPrice": 6.68,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.68
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.34,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "708238",
+    "name": "Anchor Zero-lacto Milk Standard Blue Bottle",
+    "size": "1L",
+    "currentPrice": 5.06,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.06
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 5.06,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "799811",
+    "name": "Free From Lactose Milk Full Cream Carton",
+    "size": "1L",
+    "currentPrice": 3.8,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.8
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "83836",
+    "name": "So Good Almond Milk Barista Edition Uht Carton",
+    "size": "1L",
+    "currentPrice": 3.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "802373",
+    "name": "Anchor Protein+ Milk Lite Bottle",
+    "size": "2L",
+    "currentPrice": 6.68,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.68
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.34,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "596966",
+    "name": "Woolworths Milk Lite Uht Carton",
+    "size": "1L",
+    "currentPrice": 2.19,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 2.19
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 2.19,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "269671",
+    "name": "Anchor Uht Milk Blue Top Ctn",
+    "size": "1L",
+    "currentPrice": 3.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.49,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "6029198",
+    "name": "Anchor Protein+ Flavoured Milk Chocolate Shake Bottle",
+    "size": "375mL",
+    "currentPrice": 4.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 12,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "215455",
+    "name": "Macro Organic Soy Milk Carton",
+    "size": "1L",
+    "currentPrice": 3.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.49,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "148781",
+    "name": "Vitasoy Oat Milk Milky Carton",
+    "size": "1L",
+    "currentPrice": 3.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.99,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "811500",
+    "name": "Anchor Cream Long Life Carton",
+    "size": "250mL",
+    "currentPrice": 4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 16,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "901450",
+    "name": "Macro Organic Almond Milk Unsweetened Carton",
+    "size": "1L",
+    "currentPrice": 4.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.49,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "546321",
+    "name": "Meadow Fresh Milk Trim Calci-trim Bottle",
+    "size": "1L",
+    "currentPrice": 3.75,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.75
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.75,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "83273",
+    "name": "So Good Oat Milk Barista Edition Uht Carton",
+    "size": "1L",
+    "currentPrice": 3.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "334369",
+    "name": "So Good Oat Milk Extra Creamy Carton",
+    "size": "1L",
+    "currentPrice": 4.19,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.19
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.19,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "794932",
+    "name": "Vitasoy Coconut Milk Unsweetened Carton",
+    "size": "1L",
+    "currentPrice": 3.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.3,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "853540",
+    "name": "Kara Coconut Milk Classic Carton",
+    "size": "200mL",
+    "currentPrice": 2.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 2.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 11.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "6029057",
+    "name": "Anchor Protein+ Flavoured Milk Iced Coffee Shake Bottle",
+    "size": "375mL",
+    "currentPrice": 4.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 12,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "792941",
+    "name": "Meadow Fresh Calci Strong Flavoured Milk Chocolate Bottle",
+    "size": "2L",
+    "currentPrice": 6,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "6000571",
+    "name": "All Good Coconut Milk Barista Carton",
+    "size": "1L",
+    "currentPrice": 5.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 5.29,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "799813",
+    "name": "Free From Lactose Milk Lite Uht Carton",
+    "size": "1L",
+    "currentPrice": 3.8,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.8
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "789357",
+    "name": "Woolworths Milk Powder Full Cream Bag",
+    "size": "1kg",
+    "currentPrice": 12.79,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 12.79
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 12.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "710014",
+    "name": "Sanitarium So Good Almond Milk Original Carton",
+    "size": "1L",
+    "currentPrice": 4.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.49,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "321700",
+    "name": "Meadow Fresh Calci Strong Flavoured Milk Chocolate Uht Carton",
+    "size": "250mL",
+    "currentPrice": 1.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 1.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282849",
+    "name": "Anchor Milk Lite 98.5% Fat Free Bottle",
+    "size": "1L",
+    "currentPrice": 3.45,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.45
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 3.45,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "282640",
+    "name": "Anchor Calci Yum Flavoured Milk Chocolate Carton",
+    "size": "250mL",
+    "currentPrice": 1.35,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 1.35
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 5.4,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "701783",
+    "name": "Meadow Fresh Milk Original Uht Carton",
+    "size": "250mL",
+    "currentPrice": 1.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 1.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 5.96,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "171100",
+    "name": "Otis Oat Milk The Barista One Carton",
+    "size": "1L",
+    "currentPrice": 4.89,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.89
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.89,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "6000005",
+    "name": "Otis Oat Milk High Fibre \u0026 Low Fat Carton",
+    "size": "1L",
+    "currentPrice": 4.89,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.89
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "milk"
+    ],
+    "unitPrice": 4.89,
+    "unitName": "L",
+    "originalUnitQuantity": 1
+  },
+  {
+    "id": "281913",
+    "name": "Mainland Grated Cheese Tasty Bag",
+    "size": "375g",
+    "currentPrice": 9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 24,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "48518",
+    "name": "Mainland Cheese Colby Block",
+    "size": "500g",
+    "currentPrice": 9.4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "115173",
+    "name": "Anchor Sour Cream Original",
+    "size": "250g 125g pottLes 2pack",
+    "currentPrice": 3.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 15.600000000000001,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281835",
+    "name": "Mainland Cheese Edam Block",
+    "size": "500g",
+    "currentPrice": 9.4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "375240",
+    "name": "Woolworths Cheese Cheddar Everyday Block",
+    "size": "1kg",
+    "currentPrice": 12.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 12.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 12.5,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281809",
+    "name": "Woolworths Cheese Edam Block",
+    "size": "1kg",
+    "currentPrice": 13.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 13.3,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753091",
+    "name": "Anchor Sour Cream Original",
+    "size": "250g",
+    "currentPrice": 4.65,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.65
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.6,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "434914",
+    "name": "Woolworths Cheese Cheddar Everyday Block",
+    "size": "500g",
+    "currentPrice": 8,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "674695",
+    "name": "Galaxy Feta Cheese Creamy Greek Style Block",
+    "size": "200g",
+    "currentPrice": 5.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 27.5,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281636",
+    "name": "Alpine Cheese Colby Block",
+    "size": "1kg",
+    "currentPrice": 13.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 13.5,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281634",
+    "name": "Alpine Cheese Edam Block",
+    "size": "1kg",
+    "currentPrice": 13.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 13.5,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "347054",
+    "name": "Alpine Cheese Block Tasty",
+    "size": "800g",
+    "currentPrice": 13.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16.9,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281714",
+    "name": "Meadow Fresh Sour Cream Traditional",
+    "size": "250g",
+    "currentPrice": 3.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281810",
+    "name": "Woolworths Cheese Colby Block",
+    "size": "1kg",
+    "currentPrice": 13.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 13.3,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281755",
+    "name": "Bouton Dor Feta Cheese Block",
+    "size": "200g",
+    "currentPrice": 5.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 30,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "387505",
+    "name": "Woolworths Mozzarella Cheese Grated Bag",
+    "size": "500g",
+    "currentPrice": 11.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 11.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 22.599999999999998,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "6001461",
+    "name": "Woolworths Parmesan Cheese",
+    "size": "250g",
+    "currentPrice": 7.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 31.6,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "6001481",
+    "name": "Woolworths Haloumi Cheese",
+    "size": "200g",
+    "currentPrice": 6.59,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.59
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 33,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281916",
+    "name": "Mainland Mozzarella Cheese Grated Bag",
+    "size": "375g",
+    "currentPrice": 9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 24,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753041",
+    "name": "Anchor Cottage Cheese Original Tub",
+    "size": "500g",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 14,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "387047",
+    "name": "Woolworths Mozzarella Cheese Grated Bag",
+    "size": "300g",
+    "currentPrice": 8.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 27.7,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753057",
+    "name": "Anchor Sour Cream Lite",
+    "size": "250g",
+    "currentPrice": 4.65,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.65
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.6,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281608",
+    "name": "Meadowfresh Cream Cheese Tub",
+    "size": "250g",
+    "currentPrice": 5.1,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.1
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 20.4,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "388836",
+    "name": "Woolworths Cheese Tasty Block",
+    "size": "800g",
+    "currentPrice": 13.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16.599999999999998,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281911",
+    "name": "Mainland Cheese Edam Block",
+    "size": "1kg",
+    "currentPrice": 17.7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 17.7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 17.7,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281577",
+    "name": "Ornelle Parmesan Cheese Grated Bag",
+    "size": "100g",
+    "currentPrice": 5.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 59.900000000000006,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "314978",
+    "name": "Meadow Fresh Sour Cream",
+    "size": "125g",
+    "currentPrice": 2.39,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 2.39
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 19.099999999999998,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753052",
+    "name": "Anchor Cream Cheese Original Tub",
+    "size": "250g",
+    "currentPrice": 5.69,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.69
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 22.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281639",
+    "name": "Meadowfresh Cottage Cheese Light Tub",
+    "size": "250g",
+    "currentPrice": 4.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281646",
+    "name": "Meadowfresh Cream Cheese Tub",
+    "size": "150g",
+    "currentPrice": 3.79,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.79
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 25.299999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281625",
+    "name": "Woolworths Camembert Cheese Wheel",
+    "size": "125g",
+    "currentPrice": 3.59,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.59
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 28.700000000000003,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281753",
+    "name": "Meadowfresh Cottage Cheese Tub",
+    "size": "250g",
+    "currentPrice": 4.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 16.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "811324",
+    "name": "Dairyworks Cheese Slices Tasty Pack",
+    "size": "500g",
+    "currentPrice": 9.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 19.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281859",
+    "name": "Chesdale Cheese Slices Tasty Pack",
+    "size": "250g",
+    "currentPrice": 5.19,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.19
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 20.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281626",
+    "name": "Woolworths Brie Cheese Wheel",
+    "size": "125g",
+    "currentPrice": 3.59,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 3.59
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 28.700000000000003,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "48211",
+    "name": "Mainland Cheese Colby Block",
+    "size": "1kg",
+    "currentPrice": 17.7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 17.7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 17.7,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753104",
+    "name": "Anchor Sour Cream Original",
+    "size": "500g",
+    "currentPrice": 6.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 13.799999999999999,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "219117",
+    "name": "The Collective Sour Cream Squeezy",
+    "size": "125g",
+    "currentPrice": 2.4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 2.4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 19.2,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281903",
+    "name": "Chesdale Cheese Slices Cheddar Pack",
+    "size": "250g",
+    "currentPrice": 5.19,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.19
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 20.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "752949",
+    "name": "Anchor Cottage Cheese Tub",
+    "size": "250g",
+    "currentPrice": 4.69,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.69
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281805",
+    "name": "Woolworths Cheese Edam Block",
+    "size": "500g",
+    "currentPrice": 8.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "388120",
+    "name": "Woolworths Cheese Snack Everyday Sticks 10pk",
+    "size": "200g",
+    "currentPrice": 5.95,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.95
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 29.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "707134",
+    "name": "Dairyworks Parmesan Cheese Grated Bag",
+    "size": "200g",
+    "currentPrice": 7.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 40,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "387148",
+    "name": "Woolworths Tasty Cheese Grated Bag",
+    "size": "500g",
+    "currentPrice": 11.29,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 11.29
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 22.599999999999998,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "753053",
+    "name": "Anchor Cream Cheese Spreadable Tub",
+    "size": "250g",
+    "currentPrice": 5.69,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.69
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 22.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "387329",
+    "name": "Woolworths Tasty Cheese Grated Bag",
+    "size": "300g",
+    "currentPrice": 8.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 27.7,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "684061",
+    "name": "Anchor Cheese Slices Tasty Pack",
+    "size": "250g",
+    "currentPrice": 4.7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "752970",
+    "name": "Anchor Cottage Cheese \u0026 Chives Tub",
+    "size": "250g",
+    "currentPrice": 4.69,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.69
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 18.799999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "281872",
+    "name": "Mainland Cheese Tasty Block",
+    "size": "700g",
+    "currentPrice": 17.7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 17.7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 25.299999999999997,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "79223",
+    "name": "Philadelphia Cream Cheese Tub",
+    "size": "250g",
+    "currentPrice": 5.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 21.200000000000003,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "811334",
+    "name": "Dairyworks Cheese Slices Edam Pack",
+    "size": "500g",
+    "currentPrice": 9.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 19.8,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "387117",
+    "name": "Woolworths Parmesan Cheese Grated Bag",
+    "size": "200g",
+    "currentPrice": 7.9,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.9
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "cheese"
+    ],
+    "unitPrice": 39.5,
+    "unitName": "kg",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "747311",
+    "name": "Much Moore Wonders Ice Cream Vanilla Dreamie",
+    "size": "2L",
+    "currentPrice": 5.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.8000000000000003,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "924902",
+    "name": "Tip Top Moments Frozen Dessert Cookies \u0026 Cream Tub",
+    "size": "2L",
+    "currentPrice": 6.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.2,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269506",
+    "name": "Tip Top Ice Cream Vanilla Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269507",
+    "name": "Tip Top Ice Cream French Vanilla Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "477115",
+    "name": "Tip Top Ice Cream Choc Fudge Sundae",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "910170",
+    "name": "Tip Top Moments Frozen Dessert Neapolitan Tub",
+    "size": "2L",
+    "currentPrice": 6.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.2,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "924200",
+    "name": "Tip Top Ice Cream Rocky Road Caramel Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269509",
+    "name": "Tip Top Ice Cream Hokey Pokey Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269528",
+    "name": "Tip Top Ice Cream Chocolate Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "925744",
+    "name": "Much Moore Awesome Ice Cream Vanilla Tub",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "910262",
+    "name": "Tip Top Moments Frozen Dessert Vanilla Tub",
+    "size": "2L",
+    "currentPrice": 6.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 6.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.2,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "799723",
+    "name": "Much Moore Ice Cream Awesome Foursome Cravings",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269508",
+    "name": "Tip Top Ice Cream Boysenberry Ripple Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "239634",
+    "name": "Much Moore Awesome Ice Cream Cookies \u0026 Cream Tub",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "171224",
+    "name": "Much Moore Ice Cream Wonders Strawberry Yoghurt",
+    "size": "2L",
+    "currentPrice": 5.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.8000000000000003,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269494",
+    "name": "Much Moore Awesome Ice Cream Foursome Family Classic",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "560627",
+    "name": "Much Moore Awesome Ice Cream Salted Caramel",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "383608",
+    "name": "Mooloo Frozen Dessert Vanilla",
+    "size": "2L",
+    "currentPrice": 5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "925740",
+    "name": "Much Moore Wonders Frozen Dessert After Dinner Mint Tub",
+    "size": "2L",
+    "currentPrice": 5.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.8000000000000003,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "262408",
+    "name": "Much Moore Awesome Ice Cream Goody Gumdrops",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "929014",
+    "name": "Much Moore Wonders Frozen Dessert Orange Choc Chip Flake Tub",
+    "size": "2L",
+    "currentPrice": 5.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.8000000000000003,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "383123",
+    "name": "Mooloo Frozen Dessert Chocolate",
+    "size": "2L",
+    "currentPrice": 5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 2.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "117705",
+    "name": "Much Moore Awesome Ice Cream Hokey Pokey",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "53604",
+    "name": "Much Moore Premium Ice Cream Boysenberry Stracciatella",
+    "size": "2L",
+    "currentPrice": 7.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.7,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269842",
+    "name": "Tip Top Ice Cream Orange Chocolate Chip Tub",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "363278",
+    "name": "Tip Top Ice Cream Jelly Tip",
+    "size": "2L",
+    "currentPrice": 7,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 3.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "634271",
+    "name": "Kapiti Ice Cream Vanilla Bean",
+    "size": "1L",
+    "currentPrice": 9.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "799714",
+    "name": "Much Moore Ice Cream Premium Vanilla",
+    "size": "1L",
+    "currentPrice": 4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 4,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "53759",
+    "name": "Motueka Creamery Ice Cream Vanilla",
+    "size": "1L",
+    "currentPrice": 9.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "634272",
+    "name": "Kapiti Ice Cream Triple Chocolate",
+    "size": "1L",
+    "currentPrice": 9.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "225715",
+    "name": "Much Moore Ice Cream Chocolate Cookies \u0026 Fudge Tub",
+    "size": "1L",
+    "currentPrice": 7.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 7.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "116708",
+    "name": "Tip Top Crave Frozen Dessert Choc Honeycomb Dairy Free",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "54272",
+    "name": "Tip Top Crave Ice Cream Peanut Butter Cup",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "160322",
+    "name": "Tip Top Crave Ice Cream Salted Caramel Fudge",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "291584",
+    "name": "Zilch Ice Cream No Added Sugar Vanilla",
+    "size": "946mL",
+    "currentPrice": 11.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 11.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 11.799999999999999,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "385194",
+    "name": "Tip Top Crave Ice Cream Cookies \u0026 Cream Tub",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "78771",
+    "name": "Minoo Sorbet Feijoa",
+    "size": "460mL",
+    "currentPrice": 4.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "382945",
+    "name": "Tip Top Crave Ice Cream Goody Goody Gum Drops Tub",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "239465",
+    "name": "Tip Top Crave Ice Cream Gold Rush Riot Tub",
+    "size": "1.2L",
+    "currentPrice": 10.3,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 10.3
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 8.6,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "6021345",
+    "name": "Oreo Frozen Dessert Tub",
+    "size": "460mL",
+    "currentPrice": 8.4,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 8.4
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 18.3,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "345039",
+    "name": "Ben \u0026 Jerry's Ice Cream Chocolate Chip Cookie Dough Tub",
+    "size": "458mL",
+    "currentPrice": 13.99,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 13.99
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 30.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "924887",
+    "name": "Gym Bod Frozen Dessert Salted Caramel Choc Top Tub",
+    "size": "475mL",
+    "currentPrice": 12.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 12.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 26.299999999999997,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "633847",
+    "name": "Kapiti Ice Cream White Chocolate \u0026 Raspberry",
+    "size": "1L",
+    "currentPrice": 9.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "269567",
+    "name": "Minoo Sorbet Wildberry",
+    "size": "460mL",
+    "currentPrice": 4.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 4.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.8,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "920579",
+    "name": "Kapiti Ice Cream Passionfruit \u0026 Kamahi Honey Tub",
+    "size": "1L",
+    "currentPrice": 9.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "241174",
+    "name": "Motueka Creamery Ice Cream Bark Bay Belgian Chocolate Tub",
+    "size": "1L",
+    "currentPrice": 9.49,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 9.49
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 9.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "291588",
+    "name": "Zilch Ice Cream No Added Sugar Chocolate",
+    "size": "946mL",
+    "currentPrice": 11.2,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 11.2
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 11.799999999999999,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  },
+  {
+    "id": "260218",
+    "name": "Much Moore Ice Cream Lemon Cheesecake Tub",
+    "size": "1L",
+    "currentPrice": 7.5,
+    "lastUpdated": "2025-11-02T17:00:00+13:00",
+    "lastChecked": "2025-11-02T17:00:00+13:00",
+    "priceHistory": [
+      {
+        "date": "2025-11-02T17:00:00+13:00",
+        "price": 7.5
+      }
+    ],
+    "sourceSite": "woolworths.co.nz",
+    "category": [
+      "ice-cream"
+    ],
+    "unitPrice": 7.5,
+    "unitName": "L",
+    "originalUnitQuantity": 1000
+  }
+]
